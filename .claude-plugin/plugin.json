@@ -1,0 +1,9 @@
+{
+  "name": "paper-3pass-reader",
+  "displayName": "Paper 3-Pass Reader",
+  "description": "Turns a research paper into one easy web page ordered by Keshav's three-pass reading method: first pass (title, abstract, conclusion), second pass (figures and tables), third pass (details).",
+  "version": "0.1.0",
+  "author": { "name": "kywood" },
+  "license": "MIT",
+  "keywords": ["paper", "research", "reading", "study", "arxiv", "summary"]
+}
